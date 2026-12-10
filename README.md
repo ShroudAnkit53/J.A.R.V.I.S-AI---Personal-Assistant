@@ -1,15 +1,10 @@
 
 # JARVIS AI --- Personal AI Desktop Assistant
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}A futuristic AI-powered desktop assistant with a 3D HUD
+A futuristic AI-powered desktop assistant with a 3D HUD
 interface, voice interaction, system monitoring, and desktop
-automation.`</strong>`{=html}
-```{=html}
-</p>
-```
+automation.
+
 JARVIS AI is a full-stack personal assistant built with **React, Vite,
 Python, and FastAPI**. It combines a futuristic dashboard with voice and
 text commands, AI-powered conversational responses, real-time system
@@ -19,6 +14,10 @@ The backend is designed to run locally on your computer so that
 supported desktop actions are performed on the machine hosting the API.
 
 ## Features
+
+
+https://github.com/user-attachments/assets/113ab1b4-dcd1-4d2a-81ad-fb435d047b0f
+
 
 ### AI and conversation
 
